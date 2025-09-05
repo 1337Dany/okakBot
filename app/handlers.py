@@ -4,6 +4,8 @@ from aiogram.types import Message, BufferedInputFile
 
 from utils.montage_service import okak
 
+import traceback
+
 router = Router()
 
 
@@ -25,4 +27,4 @@ async def okak_message(message: Message) -> None:
 
 
     except Exception as e:
-        await message.reply_text(str(e))
+        traceback.print_exc()

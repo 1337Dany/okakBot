@@ -26,7 +26,7 @@ class okakEditor():
     def __init__(self):
         try:
             # Load and trim video
-            video = VideoFileClip('./resources/videos/Explosion.mp4')
+            video = VideoFileClip('/app/resources/videos/Explosion.mp4')
             trimmed_video = video.subclipped(0, 2)
 
             # Process frames for green screen removal
@@ -66,7 +66,7 @@ class okakEditor():
 
             # Create text clip
             text_clip = TextClip(
-                font='./resources/fonts/ARIAL.ttf',
+                # font='arial.ttf',
                 text=text_formatter.align_text(params['text']) + '\n',
                 font_size=params['text_size'],
                 color=params['text_color'],
